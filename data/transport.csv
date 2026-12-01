@@ -1,0 +1,127 @@
+service_id,operator,transport_mode,source_city,destination_city,departure_terminal,arrival_terminal,departure_datetime,arrival_datetime,price,status
+FL-101,IndiGo (Simulated),Flight,Delhi,Mumbai,Indira Gandhi International Airport T3,Chhatrapati Shivaji Maharaj International T2,2026-11-20T06:00:00+05:30,2026-11-20T08:15:00+05:30,5500.0,On Time
+FL-102,Air India (Simulated),Flight,Delhi,Mumbai,Indira Gandhi International Airport T3,Chhatrapati Shivaji Maharaj International T2,2026-11-20T08:30:00+05:30,2026-11-20T10:45:00+05:30,6200.0,Delayed
+FL-103,Vistara (Simulated),Flight,Delhi,Mumbai,Indira Gandhi International Airport T3,Chhatrapati Shivaji Maharaj International T2,2026-11-20T14:00:00+05:30,2026-11-20T16:15:00+05:30,5900.0,On Time
+FL-104,IndiGo (Simulated),Flight,Delhi,Mumbai,Indira Gandhi International Airport T3,Chhatrapati Shivaji Maharaj International T2,2026-11-20T19:30:00+05:30,2026-11-20T21:45:00+05:30,5800.0,Cancelled
+FL-105,Air India (Simulated),Flight,Mumbai,Delhi,Chhatrapati Shivaji Maharaj International T2,Indira Gandhi International Airport T3,2026-11-20T07:00:00+05:30,2026-11-20T09:15:00+05:30,5600.0,On Time
+FL-106,IndiGo (Simulated),Flight,Mumbai,Delhi,Chhatrapati Shivaji Maharaj International T2,Indira Gandhi International Airport T3,2026-11-20T17:00:00+05:30,2026-11-20T19:15:00+05:30,6100.0,On Time
+FL-107,IndiGo (Simulated),Flight,Delhi,Jaipur,Indira Gandhi International Airport T3,Jaipur International Airport T2,2026-11-20T07:30:00+05:30,2026-11-20T08:30:00+05:30,3200.0,On Time
+FL-108,Air India (Simulated),Flight,Delhi,Jaipur,Indira Gandhi International Airport T3,Jaipur International Airport T2,2026-11-20T16:00:00+05:30,2026-11-20T17:05:00+05:30,3500.0,Delayed
+FL-109,IndiGo (Simulated),Flight,Jaipur,Delhi,Jaipur International Airport T2,Indira Gandhi International Airport T3,2026-11-20T09:15:00+05:30,2026-11-20T10:15:00+05:30,3300.0,On Time
+FL-110,SpiceJet (Simulated),Flight,Delhi,Jaipur,Indira Gandhi International Airport T3,Jaipur International Airport T2,2026-11-20T21:00:00+05:30,2026-11-20T22:05:00+05:30,2900.0,On Time
+FL-111,IndiGo (Simulated),Flight,Delhi,Ranchi,Indira Gandhi International Airport T3,Birsa Munda Airport,2026-11-20T06:30:00+05:30,2026-11-20T08:20:00+05:30,4800.0,Delayed
+FL-112,Air India (Simulated),Flight,Delhi,Ranchi,Indira Gandhi International Airport T3,Birsa Munda Airport,2026-11-20T11:15:00+05:30,2026-11-20T13:10:00+05:30,5200.0,On Time
+FL-113,IndiGo (Simulated),Flight,Delhi,Ranchi,Indira Gandhi International Airport T3,Birsa Munda Airport,2026-11-20T17:45:00+05:30,2026-11-20T19:40:00+05:30,4900.0,Cancelled
+FL-114,Air India (Simulated),Flight,Ranchi,Delhi,Birsa Munda Airport,Indira Gandhi International Airport T3,2026-11-20T09:00:00+05:30,2026-11-20T11:00:00+05:30,5100.0,On Time
+FL-115,IndiGo (Simulated),Flight,Ranchi,Delhi,Birsa Munda Airport,Indira Gandhi International Airport T3,2026-11-20T14:00:00+05:30,2026-11-20T16:00:00+05:30,4700.0,Delayed
+FL-116,Air India (Simulated),Flight,Delhi,Kolkata,Indira Gandhi International Airport T3,Netaji Subhash Chandra Bose Airport,2026-11-20T06:45:00+05:30,2026-11-20T09:00:00+05:30,5400.0,On Time
+FL-117,Vistara (Simulated),Flight,Delhi,Kolkata,Indira Gandhi International Airport T3,Netaji Subhash Chandra Bose Airport,2026-11-20T13:30:00+05:30,2026-11-20T15:45:00+05:30,5800.0,On Time
+FL-118,IndiGo (Simulated),Flight,Delhi,Kolkata,Indira Gandhi International Airport T3,Netaji Subhash Chandra Bose Airport,2026-11-20T20:00:00+05:30,2026-11-20T22:15:00+05:30,5100.0,Delayed
+FL-119,IndiGo (Simulated),Flight,Kolkata,Delhi,Netaji Subhash Chandra Bose Airport,Indira Gandhi International Airport T3,2026-11-20T08:30:00+05:30,2026-11-20T10:45:00+05:30,5300.0,On Time
+FL-120,SpiceJet (Simulated),Flight,Delhi,Patna,Indira Gandhi International Airport T3,Jay Prakash Narayan Airport,2026-11-20T07:15:00+05:30,2026-11-20T08:55:00+05:30,4200.0,Cancelled
+FL-121,IndiGo (Simulated),Flight,Delhi,Patna,Indira Gandhi International Airport T3,Jay Prakash Narayan Airport,2026-11-20T10:30:00+05:30,2026-11-20T12:10:00+05:30,4500.0,On Time
+FL-122,Air India (Simulated),Flight,Delhi,Patna,Indira Gandhi International Airport T3,Jay Prakash Narayan Airport,2026-11-20T18:00:00+05:30,2026-11-20T19:40:00+05:30,4300.0,On Time
+FL-123,IndiGo (Simulated),Flight,Patna,Delhi,Jay Prakash Narayan Airport,Indira Gandhi International Airport T3,2026-11-20T13:00:00+05:30,2026-11-20T14:45:00+05:30,4400.0,On Time
+FL-124,Air India (Simulated),Flight,Delhi,Lucknow,Indira Gandhi International Airport T3,Chaudhary Charan Singh Airport T2,2026-11-20T07:00:00+05:30,2026-11-20T08:10:00+05:30,3100.0,On Time
+FL-125,IndiGo (Simulated),Flight,Delhi,Lucknow,Indira Gandhi International Airport T3,Chaudhary Charan Singh Airport T2,2026-11-20T15:30:00+05:30,2026-11-20T16:40:00+05:30,3300.0,On Time
+FL-126,Air India (Simulated),Flight,Lucknow,Delhi,Chaudhary Charan Singh Airport T2,Indira Gandhi International Airport T3,2026-11-20T09:00:00+05:30,2026-11-20T10:10:00+05:30,3200.0,On Time
+FL-127,Vistara (Simulated),Flight,Delhi,Bengaluru,Indira Gandhi International Airport T3,Kempegowda International Airport T2,2026-11-20T06:30:00+05:30,2026-11-20T09:15:00+05:30,6500.0,On Time
+FL-128,IndiGo (Simulated),Flight,Delhi,Bengaluru,Indira Gandhi International Airport T3,Kempegowda International Airport T2,2026-11-20T12:00:00+05:30,2026-11-20T14:45:00+05:30,6200.0,Delayed
+FL-129,Air India (Simulated),Flight,Bengaluru,Delhi,Kempegowda International Airport T2,Indira Gandhi International Airport T3,2026-11-20T16:00:00+05:30,2026-11-20T18:45:00+05:30,6400.0,On Time
+FL-130,IndiGo (Simulated),Flight,Kolkata,Ranchi,Netaji Subhash Chandra Bose Airport,Birsa Munda Airport,2026-11-20T08:00:00+05:30,2026-11-20T09:00:00+05:30,2800.0,On Time
+FL-131,IndiGo (Simulated),Flight,Kolkata,Ranchi,Netaji Subhash Chandra Bose Airport,Birsa Munda Airport,2026-11-20T16:30:00+05:30,2026-11-20T17:30:00+05:30,2900.0,Cancelled
+FL-132,IndiGo (Simulated),Flight,Ranchi,Kolkata,Birsa Munda Airport,Netaji Subhash Chandra Bose Airport,2026-11-20T09:45:00+05:30,2026-11-20T10:45:00+05:30,2800.0,On Time
+FL-133,SpiceJet (Simulated),Flight,Kolkata,Patna,Netaji Subhash Chandra Bose Airport,Jay Prakash Narayan Airport,2026-11-20T11:00:00+05:30,2026-11-20T12:10:00+05:30,3100.0,On Time
+FL-134,IndiGo (Simulated),Flight,Patna,Kolkata,Jay Prakash Narayan Airport,Netaji Subhash Chandra Bose Airport,2026-11-20T14:00:00+05:30,2026-11-20T15:10:00+05:30,3200.0,Delayed
+FL-135,IndiGo (Simulated),Flight,Mumbai,Jaipur,Chhatrapati Shivaji Maharaj International T2,Jaipur International Airport T2,2026-11-20T09:30:00+05:30,2026-11-20T11:15:00+05:30,4600.0,On Time
+FL-136,Air India (Simulated),Flight,Jaipur,Mumbai,Jaipur International Airport T2,Chhatrapati Shivaji Maharaj International T2,2026-11-20T12:00:00+05:30,2026-11-20T13:45:00+05:30,4700.0,On Time
+FL-137,IndiGo (Simulated),Flight,Delhi,Jodhpur,Indira Gandhi International Airport T3,Jodhpur Airport,2026-11-20T11:30:00+05:30,2026-11-20T12:50:00+05:30,3900.0,On Time
+FL-138,IndiGo (Simulated),Flight,Jodhpur,Delhi,Jodhpur Airport,Indira Gandhi International Airport T3,2026-11-20T13:30:00+05:30,2026-11-20T14:50:00+05:30,3900.0,On Time
+FL-139,SpiceJet (Simulated),Flight,Jodhpur,Ranchi,Jodhpur Airport,Birsa Munda Airport,2026-11-20T11:00:00+05:30,2026-11-20T15:30:00+05:30,7500.0,Cancelled
+TR-140,Indian Railways - Vande Bharat (Simulated),Train,Delhi,Jaipur,New Delhi Railway Station,Jaipur Junction,2026-11-20T06:10:00+05:30,2026-11-20T10:00:00+05:30,1250.0,On Time
+TR-141,Indian Railways - Shatabdi (Simulated),Train,Delhi,Jaipur,New Delhi Railway Station,Jaipur Junction,2026-11-20T15:30:00+05:30,2026-11-20T20:05:00+05:30,1100.0,Delayed
+TR-142,Indian Railways - Express (Simulated),Train,Delhi,Jaipur,New Delhi Railway Station,Jaipur Junction,2026-11-20T22:30:00+05:30,2026-11-21T04:15:00+05:30,450.0,On Time
+TR-143,Indian Railways - Vande Bharat (Simulated),Train,Jaipur,Delhi,Jaipur Junction,New Delhi Railway Station,2026-11-20T15:45:00+05:30,2026-11-20T19:35:00+05:30,1250.0,On Time
+TR-144,Indian Railways - Express (Simulated),Train,Jaipur,Delhi,Jaipur Junction,New Delhi Railway Station,2026-11-20T18:30:00+05:30,2026-11-20T23:15:00+05:30,480.0,On Time
+TR-145,Indian Railways - Rajdhani Express (Simulated),Train,Delhi,Mumbai,New Delhi Railway Station,Mumbai CSMT,2026-11-20T16:55:00+05:30,2026-11-21T08:35:00+05:30,2850.0,On Time
+TR-146,Indian Railways - Express (Simulated),Train,Delhi,Mumbai,New Delhi Railway Station,Mumbai CSMT,2026-11-20T11:20:00+05:30,2026-11-21T07:45:00+05:30,980.0,Delayed
+TR-147,Indian Railways - Rajdhani Express (Simulated),Train,Mumbai,Delhi,Mumbai CSMT,New Delhi Railway Station,2026-11-20T17:00:00+05:30,2026-11-21T08:40:00+05:30,2850.0,On Time
+TR-148,Indian Railways - Vande Bharat (Simulated),Train,Delhi,Lucknow,New Delhi Railway Station,Lucknow Charbagh,2026-11-20T06:10:00+05:30,2026-11-20T12:25:00+05:30,1400.0,On Time
+TR-149,Indian Railways - Express (Simulated),Train,Delhi,Lucknow,New Delhi Railway Station,Lucknow Charbagh,2026-11-20T21:50:00+05:30,2026-11-21T06:10:00+05:30,550.0,Cancelled
+TR-150,Indian Railways - Express (Simulated),Train,Delhi,Lucknow,New Delhi Railway Station,Lucknow Charbagh,2026-11-20T23:15:00+05:30,2026-11-21T07:30:00+05:30,520.0,On Time
+TR-151,Indian Railways - Vande Bharat (Simulated),Train,Lucknow,Delhi,Lucknow Charbagh,New Delhi Railway Station,2026-11-20T15:00:00+05:30,2026-11-20T21:15:00+05:30,1400.0,On Time
+TR-152,Indian Railways - Rajdhani Express (Simulated),Train,Delhi,Patna,New Delhi Railway Station,Patna Junction,2026-11-20T17:10:00+05:30,2026-11-21T05:30:00+05:30,2450.0,Delayed
+TR-153,Indian Railways - Express (Simulated),Train,Delhi,Patna,New Delhi Railway Station,Patna Junction,2026-11-20T13:40:00+05:30,2026-11-21T07:15:00+05:30,680.0,Cancelled
+TR-154,Indian Railways - Express (Simulated),Train,Patna,Delhi,Patna Junction,New Delhi Railway Station,2026-11-20T19:30:00+05:30,2026-11-21T12:10:00+05:30,680.0,On Time
+TR-155,Indian Railways - Rajdhani Express (Simulated),Train,Delhi,Ranchi,New Delhi Railway Station,Ranchi Junction,2026-11-20T16:10:00+05:30,2026-11-21T08:15:00+05:30,2750.0,On Time
+TR-156,Indian Railways - Express (Simulated),Train,Delhi,Ranchi,New Delhi Railway Station,Ranchi Junction,2026-11-20T20:45:00+05:30,2026-11-21T16:30:00+05:30,750.0,Delayed
+TR-157,Indian Railways - Rajdhani Express (Simulated),Train,Ranchi,Delhi,Ranchi Junction,New Delhi Railway Station,2026-11-20T17:40:00+05:30,2026-11-21T09:50:00+05:30,2750.0,On Time
+TR-158,Indian Railways - Vande Bharat (Simulated),Train,Kolkata,Ranchi,Howrah Junction,Ranchi Junction,2026-11-20T15:45:00+05:30,2026-11-20T22:50:00+05:30,1200.0,On Time
+TR-159,Indian Railways - Express (Simulated),Train,Kolkata,Ranchi,Howrah Junction,Ranchi Junction,2026-11-20T06:15:00+05:30,2026-11-20T13:45:00+05:30,380.0,Delayed
+TR-160,Indian Railways - Express (Simulated),Train,Kolkata,Ranchi,Howrah Junction,Ranchi Junction,2026-11-20T22:10:00+05:30,2026-11-21T06:00:00+05:30,410.0,On Time
+TR-161,Indian Railways - Vande Bharat (Simulated),Train,Ranchi,Kolkata,Ranchi Junction,Howrah Junction,2026-11-20T05:15:00+05:30,2026-11-20T12:20:00+05:30,1200.0,On Time
+TR-162,Indian Railways - Vande Bharat (Simulated),Train,Kolkata,Patna,Howrah Junction,Patna Junction,2026-11-20T05:55:00+05:30,2026-11-20T12:30:00+05:30,1500.0,On Time
+TR-163,Indian Railways - Express (Simulated),Train,Kolkata,Patna,Howrah Junction,Patna Junction,2026-11-20T20:00:00+05:30,2026-11-21T04:45:00+05:30,520.0,On Time
+TR-164,Indian Railways - Express (Simulated),Train,Patna,Kolkata,Patna Junction,Howrah Junction,2026-11-20T22:15:00+05:30,2026-11-21T07:00:00+05:30,520.0,Cancelled
+TR-165,Indian Railways - Vande Bharat (Simulated),Train,Patna,Ranchi,Patna Junction,Ranchi Junction,2026-11-20T07:00:00+05:30,2026-11-20T13:00:00+05:30,1050.0,On Time
+TR-166,Indian Railways - Express (Simulated),Train,Patna,Ranchi,Patna Junction,Ranchi Junction,2026-11-20T14:30:00+05:30,2026-11-20T22:15:00+05:30,350.0,Delayed
+TR-167,Indian Railways - Vande Bharat (Simulated),Train,Ranchi,Patna,Ranchi Junction,Patna Junction,2026-11-20T16:15:00+05:30,2026-11-20T22:15:00+05:30,1050.0,On Time
+TR-168,Indian Railways - Express (Simulated),Train,Jaipur,Jodhpur,Jaipur Junction,Jodhpur Junction,2026-11-20T06:00:00+05:30,2026-11-20T10:45:00+05:30,320.0,On Time
+TR-169,Indian Railways - Express (Simulated),Train,Jaipur,Jodhpur,Jaipur Junction,Jodhpur Junction,2026-11-20T14:30:00+05:30,2026-11-20T19:15:00+05:30,320.0,Delayed
+TR-170,Indian Railways - Express (Simulated),Train,Jaipur,Jodhpur,Jaipur Junction,Jodhpur Junction,2026-11-20T23:45:00+05:30,2026-11-21T05:00:00+05:30,300.0,On Time
+TR-171,Indian Railways - Express (Simulated),Train,Jodhpur,Jaipur,Jodhpur Junction,Jaipur Junction,2026-11-20T06:30:00+05:30,2026-11-20T11:15:00+05:30,320.0,On Time
+TR-172,Indian Railways - Express (Simulated),Train,Delhi,Jodhpur,New Delhi Railway Station,Jodhpur Junction,2026-11-20T07:10:00+05:30,2026-11-20T17:40:00+05:30,520.0,On Time
+TR-173,Indian Railways - Express (Simulated),Train,Delhi,Jodhpur,New Delhi Railway Station,Jodhpur Junction,2026-11-20T21:15:00+05:30,2026-11-21T07:00:00+05:30,550.0,Cancelled
+TR-174,Indian Railways - Express (Simulated),Train,Jodhpur,Delhi,Jodhpur Junction,New Delhi Railway Station,2026-11-20T19:30:00+05:30,2026-11-21T05:45:00+05:30,550.0,On Time
+TR-175,Indian Railways - Vande Bharat (Simulated),Train,Lucknow,Varanasi,Lucknow Charbagh,Varanasi Junction,2026-11-20T15:15:00+05:30,2026-11-20T19:30:00+05:30,950.0,On Time
+TR-176,Indian Railways - Express (Simulated),Train,Lucknow,Varanasi,Lucknow Charbagh,Varanasi Junction,2026-11-20T07:30:00+05:30,2026-11-20T12:45:00+05:30,280.0,On Time
+TR-177,Indian Railways - Express (Simulated),Train,Varanasi,Lucknow,Varanasi Junction,Lucknow Charbagh,2026-11-20T18:00:00+05:30,2026-11-20T23:15:00+05:30,280.0,Delayed
+BS-178,Zingbus (Simulated),Bus,Delhi,Jaipur,Kashmere Gate ISBT,Sindhi Camp Bus Stand,2026-11-20T06:00:00+05:30,2026-11-20T11:30:00+05:30,650.0,On Time
+BS-179,IntrCity SmartBus (Simulated),Bus,Delhi,Jaipur,Kashmere Gate ISBT,Sindhi Camp Bus Stand,2026-11-20T08:30:00+05:30,2026-11-20T14:00:00+05:30,750.0,Delayed
+BS-180,State Roadways (Simulated),Bus,Delhi,Jaipur,Kashmere Gate ISBT,Sindhi Camp Bus Stand,2026-11-20T12:00:00+05:30,2026-11-20T17:30:00+05:30,450.0,On Time
+BS-181,Zingbus (Simulated),Bus,Delhi,Jaipur,Kashmere Gate ISBT,Sindhi Camp Bus Stand,2026-11-20T16:00:00+05:30,2026-11-20T21:30:00+05:30,700.0,On Time
+BS-182,IntrCity SmartBus (Simulated),Bus,Delhi,Jaipur,Kashmere Gate ISBT,Sindhi Camp Bus Stand,2026-11-20T23:00:00+05:30,2026-11-21T04:30:00+05:30,800.0,On Time
+BS-183,Zingbus (Simulated),Bus,Jaipur,Delhi,Sindhi Camp Bus Stand,Kashmere Gate ISBT,2026-11-20T07:00:00+05:30,2026-11-20T12:30:00+05:30,650.0,On Time
+BS-184,IntrCity SmartBus (Simulated),Bus,Jaipur,Delhi,Sindhi Camp Bus Stand,Kashmere Gate ISBT,2026-11-20T18:00:00+05:30,2026-11-20T23:30:00+05:30,750.0,On Time
+BS-185,State Roadways (Simulated),Bus,Jaipur,Jodhpur,Sindhi Camp Bus Stand,Paota Bus Stand,2026-11-20T07:00:00+05:30,2026-11-20T13:30:00+05:30,420.0,On Time
+BS-186,Zingbus (Simulated),Bus,Jaipur,Jodhpur,Sindhi Camp Bus Stand,Paota Bus Stand,2026-11-20T13:00:00+05:30,2026-11-20T19:15:00+05:30,650.0,Delayed
+BS-187,IntrCity SmartBus (Simulated),Bus,Jaipur,Jodhpur,Sindhi Camp Bus Stand,Paota Bus Stand,2026-11-20T22:30:00+05:30,2026-11-21T04:45:00+05:30,720.0,On Time
+BS-188,State Roadways (Simulated),Bus,Jodhpur,Jaipur,Paota Bus Stand,Sindhi Camp Bus Stand,2026-11-20T14:00:00+05:30,2026-11-20T20:30:00+05:30,420.0,On Time
+BS-189,IntrCity SmartBus (Simulated),Bus,Delhi,Lucknow,Kashmere Gate ISBT,Alambagh Bus Terminal,2026-11-20T20:30:00+05:30,2026-11-21T05:30:00+05:30,950.0,On Time
+BS-190,Zingbus (Simulated),Bus,Delhi,Lucknow,Kashmere Gate ISBT,Alambagh Bus Terminal,2026-11-20T22:00:00+05:30,2026-11-21T06:45:00+05:30,900.0,Delayed
+BS-191,State Roadways (Simulated),Bus,Lucknow,Delhi,Alambagh Bus Terminal,Kashmere Gate ISBT,2026-11-20T21:00:00+05:30,2026-11-21T06:00:00+05:30,680.0,On Time
+BS-192,State Roadways (Simulated),Bus,Lucknow,Varanasi,Alambagh Bus Terminal,Varanasi Cantt Bus Stand,2026-11-20T08:00:00+05:30,2026-11-20T14:30:00+05:30,450.0,On Time
+BS-193,Zingbus (Simulated),Bus,Lucknow,Varanasi,Alambagh Bus Terminal,Varanasi Cantt Bus Stand,2026-11-20T17:00:00+05:30,2026-11-20T23:15:00+05:30,620.0,Cancelled
+BS-194,State Roadways (Simulated),Bus,Varanasi,Lucknow,Varanasi Cantt Bus Stand,Alambagh Bus Terminal,2026-11-20T15:30:00+05:30,2026-11-20T22:00:00+05:30,450.0,On Time
+BS-195,State Roadways (Simulated),Bus,Patna,Ranchi,Bairiya ISBT Patna,Kantatoli Bus Stand,2026-11-20T06:30:00+05:30,2026-11-20T14:30:00+05:30,550.0,On Time
+BS-196,IntrCity SmartBus (Simulated),Bus,Patna,Ranchi,Bairiya ISBT Patna,Kantatoli Bus Stand,2026-11-20T21:30:00+05:30,2026-11-21T05:30:00+05:30,850.0,On Time
+BS-197,State Roadways (Simulated),Bus,Ranchi,Patna,Kantatoli Bus Stand,Bairiya ISBT Patna,2026-11-20T22:00:00+05:30,2026-11-21T06:00:00+05:30,550.0,Delayed
+BS-198,State Roadways (Simulated),Bus,Kolkata,Ranchi,Esplanade Bus Terminus,Kantatoli Bus Stand,2026-11-20T20:30:00+05:30,2026-11-21T06:00:00+05:30,650.0,On Time
+BS-199,Zingbus (Simulated),Bus,Kolkata,Ranchi,Esplanade Bus Terminus,Kantatoli Bus Stand,2026-11-20T21:45:00+05:30,2026-11-21T07:15:00+05:30,890.0,Cancelled
+BS-200,Zingbus (Simulated),Bus,Delhi,Jodhpur,Kashmere Gate ISBT,Paota Bus Stand,2026-11-20T19:00:00+05:30,2026-11-21T06:30:00+05:30,1050.0,On Time
+BS-201,State Roadways (Simulated),Bus,Delhi,Jodhpur,Kashmere Gate ISBT,Paota Bus Stand,2026-11-20T20:30:00+05:30,2026-11-21T08:00:00+05:30,850.0,Cancelled
+BS-202,IntrCity SmartBus (Simulated),Bus,Jodhpur,Delhi,Paota Bus Stand,Kashmere Gate ISBT,2026-11-20T18:30:00+05:30,2026-11-21T06:00:00+05:30,1050.0,On Time
+BS-203,State Roadways (Simulated),Bus,Varanasi,Patna,Varanasi Cantt Bus Stand,Bairiya ISBT Patna,2026-11-20T08:00:00+05:30,2026-11-20T14:00:00+05:30,380.0,On Time
+CB-204,MakeMyTrip Intercity Cab (Simulated),Cab,Delhi,Jaipur,Central Delhi Cab Stand,Jaipur City Cab Stand,2026-11-20T06:00:00+05:30,2026-11-20T10:30:00+05:30,3800.0,On Time
+CB-205,Uber Intercity (Simulated),Cab,Delhi,Jaipur,Central Delhi Cab Stand,Jaipur City Cab Stand,2026-11-20T09:00:00+05:30,2026-11-20T13:45:00+05:30,4100.0,On Time
+CB-206,Ola Outstation (Simulated),Cab,Delhi,Jaipur,Central Delhi Cab Stand,Jaipur City Cab Stand,2026-11-20T14:00:00+05:30,2026-11-20T18:30:00+05:30,3950.0,Delayed
+CB-207,MakeMyTrip Intercity Cab (Simulated),Cab,Delhi,Jaipur,Central Delhi Cab Stand,Jaipur City Cab Stand,2026-11-20T18:30:00+05:30,2026-11-20T23:00:00+05:30,3800.0,On Time
+CB-208,Uber Intercity (Simulated),Cab,Jaipur,Delhi,Jaipur City Cab Stand,Central Delhi Cab Stand,2026-11-20T08:00:00+05:30,2026-11-20T12:30:00+05:30,4000.0,On Time
+CB-209,Ola Outstation (Simulated),Cab,Jaipur,Delhi,Jaipur City Cab Stand,Central Delhi Cab Stand,2026-11-20T15:00:00+05:30,2026-11-20T19:30:00+05:30,3950.0,On Time
+CB-210,Ola Outstation (Simulated),Cab,Jaipur,Jodhpur,Jaipur City Cab Stand,Jodhpur Station Cab Stand,2026-11-20T07:00:00+05:30,2026-11-20T12:30:00+05:30,4600.0,On Time
+CB-211,MakeMyTrip Intercity Cab (Simulated),Cab,Jaipur,Jodhpur,Jaipur City Cab Stand,Jodhpur Station Cab Stand,2026-11-20T13:30:00+05:30,2026-11-20T19:00:00+05:30,4500.0,On Time
+CB-212,Gozo Cabs (Simulated),Cab,Jodhpur,Jaipur,Jodhpur Station Cab Stand,Jaipur City Cab Stand,2026-11-20T10:00:00+05:30,2026-11-20T15:30:00+05:30,4400.0,Delayed
+CB-213,MakeMyTrip Intercity Cab (Simulated),Cab,Delhi,Lucknow,Central Delhi Cab Stand,Gomti Nagar Cab Stand,2026-11-20T06:30:00+05:30,2026-11-20T14:00:00+05:30,6200.0,On Time
+CB-214,Uber Intercity (Simulated),Cab,Delhi,Lucknow,Central Delhi Cab Stand,Gomti Nagar Cab Stand,2026-11-20T15:00:00+05:30,2026-11-20T22:30:00+05:30,6500.0,On Time
+CB-215,Ola Outstation (Simulated),Cab,Lucknow,Varanasi,Gomti Nagar Cab Stand,Varanasi Cantt Cab Stand,2026-11-20T08:30:00+05:30,2026-11-20T14:00:00+05:30,3900.0,On Time
+CB-216,Gozo Cabs (Simulated),Cab,Lucknow,Varanasi,Gomti Nagar Cab Stand,Varanasi Cantt Cab Stand,2026-11-20T14:00:00+05:30,2026-11-20T19:30:00+05:30,3750.0,On Time
+CB-217,MakeMyTrip Intercity Cab (Simulated),Cab,Patna,Ranchi,Patna City Cab Stand,Ranchi Main Road Cab Stand,2026-11-20T07:00:00+05:30,2026-11-20T14:00:00+05:30,5200.0,On Time
+CB-218,Uber Intercity (Simulated),Cab,Patna,Ranchi,Patna City Cab Stand,Ranchi Main Road Cab Stand,2026-11-20T13:00:00+05:30,2026-11-20T20:00:00+05:30,5400.0,Cancelled
+CB-219,Uber Intercity (Simulated),Cab,Delhi,Jodhpur,Central Delhi Cab Stand,Jodhpur Station Cab Stand,2026-11-20T06:00:00+05:30,2026-11-20T16:30:00+05:30,7800.0,On Time
+CB-220,MakeMyTrip Intercity Cab (Simulated),Cab,Jodhpur,Delhi,Jodhpur Station Cab Stand,Central Delhi Cab Stand,2026-11-20T07:00:00+05:30,2026-11-20T17:30:00+05:30,7900.0,Delayed
+CB-221,Ola Outstation (Simulated),Cab,Delhi,Varanasi,Central Delhi Cab Stand,Varanasi Cantt Cab Stand,2026-11-20T05:30:00+05:30,2026-11-20T18:30:00+05:30,8900.0,On Time
+CB-222,MakeMyTrip Intercity Cab (Simulated),Cab,Varanasi,Delhi,Varanasi Cantt Cab Stand,Central Delhi Cab Stand,2026-11-20T06:00:00+05:30,2026-11-20T19:00:00+05:30,8800.0,On Time
+CB-223,Uber Intercity (Simulated),Cab,Kolkata,Ranchi,Salt Lake Cab Hub,Ranchi Main Road Cab Stand,2026-11-20T06:00:00+05:30,2026-11-20T14:30:00+05:30,6200.0,On Time
+CB-224,MakeMyTrip Intercity Cab (Simulated),Cab,Ranchi,Kolkata,Ranchi Main Road Cab Stand,Salt Lake Cab Hub,2026-11-20T07:30:00+05:30,2026-11-20T16:00:00+05:30,6100.0,On Time
+CB-225,Gozo Cabs (Simulated),Cab,Patna,Lucknow,Patna City Cab Stand,Gomti Nagar Cab Stand,2026-11-20T06:30:00+05:30,2026-11-20T15:30:00+05:30,6800.0,On Time
+CB-226,Uber Intercity (Simulated),Cab,Varanasi,Patna,Varanasi Cantt Cab Stand,Patna City Cab Stand,2026-11-20T09:00:00+05:30,2026-11-20T14:30:00+05:30,4200.0,On Time
